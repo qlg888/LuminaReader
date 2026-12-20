@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <files-path name="quote_cards" path="quote_cards/" />
+    <files-path name="exports" path="exports/" />
+    <files-path name="books" path="books/" />
+    <cache-path name="shared_cache" path="." />
+</paths>

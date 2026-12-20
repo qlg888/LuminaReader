@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lumina 墨韵</string>
+    <string name="shortcut_continue_reading">继续阅读</string>
+    <string name="shortcut_wifi_transfer">Wi-Fi 传书</string>
+    <string name="widget_continue_reading_label">继续阅读</string>
+    <string name="widget_continue_reading_desc">展示最近在读书籍进度与今日阅读时长</string>
+</resources>

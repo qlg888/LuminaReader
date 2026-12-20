@@ -1,0 +1,24 @@
+# Gradle & Kotlin
+.gradle/
+.kotlin/
+build/
+app/build/
+
+# Local environment, signing secrets & temporary build dirs
+local.properties
+.keystore/
+.tmp/
+.build-tmp/
+
+# Release artifacts
+dist/*.apk
+*.apk
+*.aab
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.DS_Store
+Thumbs.db

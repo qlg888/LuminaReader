@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="continue_reading"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_continue_reading"
+        android:shortcutLongLabel="@string/shortcut_continue_reading">
+        <intent
+            android:action="com.luminareader.action.CONTINUE_READING"
+            android:targetPackage="com.luminareader"
+            android:targetClass="com.luminareader.MainActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="wifi_transfer"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_wifi_transfer"
+        android:shortcutLongLabel="@string/shortcut_wifi_transfer">
+        <intent
+            android:action="com.luminareader.action.WIFI_TRANSFER"
+            android:targetPackage="com.luminareader"
+            android:targetClass="com.luminareader.MainActivity" />
+    </shortcut>
+</shortcuts>
