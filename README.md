@@ -3,7 +3,7 @@
 [![Android](https://img.shields.io/badge/Android-API%2026%2B-3DDC84?logo=android&logoColor=white)](https://developer.android.com)
 [![Kotlin](https://img.shields.io/badge/Kotlin-2.4-7F52FF?logo=kotlin&logoColor=white)](https://kotlinlang.org)
 [![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-Material%203-4285F4?logo=jetpackcompose&logoColor=white)](https://developer.android.com/compose)
-[![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-crimson.svg)](LICENSE)
 
 一款纯本地、零广告、全格式的 Android 电子书与漫画阅读器，基于 **Kotlin + Jetpack Compose + Material 3 + Room + DataStore** 构建。
 
@@ -69,7 +69,7 @@ LuminaReader/
 │   │   └── widget/              # 桌面继续阅读 AppWidget
 │   └── src/test/java/           # JVM 单元测试
 ├── gradle/libs.versions.toml    # Gradle Version Catalog
-├── LICENSE                      # Apache-2.0 开源协议
+├── LICENSE                      # MIT + NO CLAUDE License (MITNC-1.0)
 └── README.md
 ```
 
@@ -127,6 +127,6 @@ cd LuminaReader
 
 ---
 
-## 开源协议
+## 授权协议
 
-本项目基于 [Apache License 2.0](LICENSE) 开源。
+本项目采用 **[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)**（`SPDX-License-Identifier: LicenseRef-MITNC-1.0`）发布。
